@@ -6,8 +6,9 @@
 -Mags Buyable at Traders
 -Grulag's Halved Stalkers Population at Hubs
 -G.A.M.M.A. YACS no quit
+-G.A.M.M.A. Press Key to Drop Item
 -G.A.M.M.A. Free Zoom v3
--G.A.M.M.A. FDDA Rework 
+-G.A.M.M.A. FDDA Rework
 -G.A.M.M.A. Fast Travel Limiter Rebalance
 -G.A.M.M.A. Bounty Squads Rework
 -G.A.M.M.A. Bounty Squad Kill
@@ -84,10 +85,11 @@
 +Oleh's Fluid Weapon Draw and Reload
 +Oleh's Tasks Crash Fixes
 +Oleh's Package Loot Rework
++Jack Harris's HUBs Tweaks
 +Jack Harris's Better Knife Skinning
 +Jack Harris's Anti Lag
 +Disable Bounty Squads by Jack Harris
-+Despawn Hospital Barricade by Jack Harris
+-Despawn Hospital Barricade by Jack Harris
 +Scrunkly's Collection of Mods
 +478- Custom iTheon's PDA Taskboard - lizzardman
 +463- Tasks QoL Pack - Serious
@@ -121,9 +123,11 @@
 +438- Sights and Optics Retexture - Meowie
 +437- Weighted NPC Random Loadouts - SD
 +360- GAMMA Reload Timing Fix - aegis27
++Oleh's NPC Footstep Sounds
 +Oleh's Miscellaneous Sound Improvements
 +Oleh's Extended MovementSFX
 +Oleh's Weapons Sounds Tweaks and Fixes
++Oleh's Streamlined Weapon VFX
 +G.A.M.M.A. Repair Kit Renaming
 +G.A.M.M.A. Guns Have No Condition
 +417- New Extensible RF Sources - Catspaw
@@ -248,7 +252,8 @@
 +G.A.M.M.A. Upgrades Overhaul
 +G.A.M.M.A. Tutorials
 +G.A.M.M.A. Stealth Crash Fix
-+G.A.M.M.A. Snipers Remover
+-G.A.M.M.A. Snipers Remover
++G.A.M.M.A. Spawn Overlays
 +G.A.M.M.A. Scopes radius fixes
 +G.A.M.M.A. Rostok Mutant Arena Remover
 +G.A.M.M.A. Reliable Animation Settings
@@ -326,7 +331,6 @@
 +G.A.M.M.A. Icons replacer and fixes
 +G.A.M.M.A. Icons Cr3pis Ammo
 +G.A.M.M.A. Icons
-+G.A.M.M.A. Press Key to Drop Item
 +G.A.M.M.A. Minimalist HUD
 +G.A.M.M.A. UI
 +G.A.M.M.A. HUD_separator
@@ -344,7 +348,8 @@
 +G.A.M.M.A. Helmets need armor repair kits
 +G.A.M.M.A. Expert toolkits tier 5
 +G.A.M.M.A. Exo Balance
-+G.A.M.M.A. Economy no BAS injection
++G.A.M.M.A. Economy no BAS injection+
++G.A.M.M.A. Cannot Sell Guns and Armors
 +G.A.M.M.A. Economy (don't disable, turn on Black Market to buy gear)
 +G.A.M.M.A. Dynamic Tasks Balance
 +G.A.M.M.A. Dynamic Loot Balance
@@ -358,9 +363,13 @@
 +G.A.M.M.A. Armors repair like WPO
 +G.A.M.M.A. Achievements Balance
 +G.A.M.M.A. Economy and Craft_separator
++502- Prone Fix - Dorns
++501- Drop Disassemble On Press - Stimpestamp
++500- Smart Melee Targeting - Jack_Harris
+-499- Remove Signal Flares - Jack_Harris
 +498- Better Upgrade Tooltips - Verdatim
 +497- UI Fixes - Jack_Harris
-+496- Phantoms Fixes - Jack_Harris
+-496- Phantoms Fixes - Jack_Harris
 +495- Weapon Armor Trading Fix - ilrathcxv
 +494- Pathfinder Clash Routing and A-life Pathing Manager - Jack_Harris
 -492- Fair Autocomplete Tasks Enhanced - Priler
@@ -418,7 +427,7 @@
 +400- Bar Map Edits - Karobeccary
 +399- Tosox Mini Mods Repo - Tosox
 +396- Glowsticks Reanimated - lizzardman
-+395- Pripyat Department Store Open Doors - ComradeCatilina
+-395- Pripyat Department Store Open Doors - ComradeCatilina
 +394- Return Menu Music - Mirrowel
 +393- Disassembly Item Tweaks - Asshall
 +392- NPCs Don't Attack Boxes - OnTuMuCT
@@ -519,7 +528,7 @@
 +268- VSSK Reanimation and Remodel - BarryBogs
 +267- Dynamic Dialog UI - Demonized
 +266- UMP Reanimation Addons - FIREBREATH
--265- NPCs Die in Emissions for Real - TheMrDemonized
++265- NPCs Die in Emissions for Real - TheMrDemonized
 +262- MP412 Rex Reanimation - Aoldri
 -260- 2D Scopes 32-9 Resolution Patch - Kuez
 -259- 2D Scopes 16-10 Resolution Patch - Kuez
