@@ -196,6 +196,18 @@ function scale_100_for_pellets(obj, sec, base_file, base_func, param)
     return base_damage * max_pellet_count
 end
 
+-- Psy health regeneration granted by a drug (arszi_psy.script)
+-- Shown as % of psy health per real minute, hopefully
+local psy_regen_booster_divider = 35
+function get_booster_psy_health_regen(obj, sec)
+    if not arszi_psy then
+        return 0
+    end
+    local psy_boost = SYS_GetParam(2, sec, "boost_telepat_protection", 0) or 0
+    local time_factor = level and level.get_time_factor and level.get_time_factor() or 6
+    return psy_boost / psy_regen_booster_divider * time_factor * 60 * 100
+end
+
 -- Outfits Affect Movespeed only answers for objects, so read its speed table by section otherwise
 local outfit_speed_ini
 function get_outfit_speed(obj, sec)

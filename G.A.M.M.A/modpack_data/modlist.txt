@@ -23,6 +23,8 @@
 -Blindside's MP412 Rex Reanimation Module by Kute
 -Banger's Silencers Icons Fix
 -Apathy's Better Detector Position
+-ATHI's Mags Redux Mod Madness 19.1.2025+
+-Anomaly Magazines Redux (need to disable GAMMA unjam reload same key)
 -493- Alife Guard - damian_sirbu
 -483- Alife Plus - damian_sirbu
 -482- Xlib - damian_sirbu
@@ -81,6 +83,7 @@
 +G.A.M.M.A. Disabled (DO NOT ACTIVATE)_separator
 -307- French Rework Improved Translation & Enhanced Style - Thundard
 -377- GAMMA Portugues Brasileiro Traducao - PedroAmaral89
++Blobs Zaton SIN Defence
 +Maybelline's Restore XCV phantoms
 +Oleh's Fluid Weapon Draw and Reload
 +Oleh's Tasks Crash Fixes
@@ -114,8 +117,7 @@
 +Alternative Addons & Patches_separator
 +G.A.M.M.A. Inspect on double tap F disabler
 +G.A.M.M.A. Unjam Reload on the same key
--ATHI's Mags Redux Mod Madness 19.1.2025+
--Anomaly Magazines Redux (need to disable GAMMA unjam reload same key)
+-502- GAMMA Mags Reloaded - Andtheherois
 -261- Ammo Check - Ishmaeel
 +Realistic Magazines_separator
 +G.A.M.M.A. Deer Hunter as 338 Federal
@@ -348,7 +350,7 @@
 +G.A.M.M.A. Helmets need armor repair kits
 +G.A.M.M.A. Expert toolkits tier 5
 +G.A.M.M.A. Exo Balance
-+G.A.M.M.A. Economy no BAS injection+
++G.A.M.M.A. Economy no BAS injection
 +G.A.M.M.A. Cannot Sell Guns and Armors
 +G.A.M.M.A. Economy (don't disable, turn on Black Market to buy gear)
 +G.A.M.M.A. Dynamic Tasks Balance
@@ -363,13 +365,12 @@
 +G.A.M.M.A. Armors repair like WPO
 +G.A.M.M.A. Achievements Balance
 +G.A.M.M.A. Economy and Craft_separator
-+502- Prone Fix - Dorns
-+501- Drop Disassemble On Press - Stimpestamp
-+500- Smart Melee Targeting - Jack_Harris
--499- Remove Signal Flares - Jack_Harris
-+498- Better Upgrade Tooltips - Verdatim
-+497- UI Fixes - Jack_Harris
--496- Phantoms Fixes - Jack_Harris
++501- Zone Recycle Bin - Catspaw
++500- Prone Fix - Dorns
++499- Drop Disassemble On Press - Stimpestamp
++498- Smart Melee Targeting - Jack_Harris
++497- Better Upgrade Tooltips - Verdatim
++496- UI Fixes - Jack_Harris
 +495- Weapon Armor Trading Fix - ilrathcxv
 +494- Pathfinder Clash Routing and A-life Pathing Manager - Jack_Harris
 -492- Fair Autocomplete Tasks Enhanced - Priler
@@ -501,7 +502,7 @@
 +304- Dark Signal Weather and Ambiance Audio - Shrike
 +303- Dark Signal UI Audio - Shrike
 +302- Minimalist companion UI - Kageeskl
-+301- Immersive Skinning - Utjan
+-301- Immersive Skinning - Utjan
 -300- Blood pool with trails and steps - xcvb
 +299- Blind Dogs Remodel and Retexture - KynesPeace
 +298- Pseudodogs and Psydogs Remodel and Retexture - KynesPeace
